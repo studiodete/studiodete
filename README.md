@@ -1,5 +1,5 @@
 
-# DÊTÊ Studio
+# DETE Studio
 
 **Design & Development**
 
