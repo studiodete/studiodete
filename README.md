@@ -1,57 +1,52 @@
 
-<div align="center">
+# DÊTÊ Studio
 
-# DÊTÊ STUDIO
+**Design & Development**
 
-### Design & Development
+*Creating what comes next.*
 
-**Creating what comes next.**
-
-Independent software studio building mobile applications,
-games and interactive digital experiences.
+Independent software studio building mobile applications, games and interactive digital experiences.
 
 [![Instagram](https://img.shields.io/badge/Instagram-181818?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/studio.dete/)
-
-</div>
 
 ---
 
 ## About Us
 
-DÊTÊ Studio is an independent Brazilian software studio
-focused on developing original digital products.
+DETE Studio is an independent Brazilian software studio dedicated to creating original digital products.
 
-We combine technology, design and creativity to build
-applications that simplify everyday life and games
-that deliver engaging experiences.
+We combine design, technology and creativity to develop applications that simplify everyday life and games that deliver engaging experiences.
 
-## Our Focus
-
-- Mobile Applications
-- Mobile Games
-- Digital Product Design
-- Interactive Experiences
-- Research & Innovation
-
-## Our Mission
-
-Transform ideas into meaningful digital products through
-creativity, simplicity, performance and innovation.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h2>Our Focus</h2>
+      <ul>
+        <li>Mobile Applications</li>
+        <li>Mobile Games</li>
+        <li>Digital Product Design</li>
+        <li>Interactive Experiences</li>
+        <li>Research & Innovation</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h2>Our Mission</h2>
+      <p>Transform ideas into meaningful digital products through creativity, simplicity and technology.</p>
+      <p>Build intuitive, accessible and engaging experiences designed for people.</p>
+    </td>
+  </tr>
+</table>
 
 ## Our Products
 
-New applications and games are currently in development.
+We are currently developing original applications and games, exploring new possibilities in the mobile ecosystem.
 
 Stay tuned for upcoming releases.
 
 ---
 
-<div align="center">
-
-**DÊTÊ Studio — Design & Development**
+**DETE Studio — Design & Development**
 
 Made in Brazil.
 
 © 2026 DETE Studio.
-
-</div>
